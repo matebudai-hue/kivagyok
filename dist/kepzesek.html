@@ -8,9 +8,10 @@
     <link rel="stylesheet" href="style.css?v=20261203-jegtoro">
     <link rel="stylesheet" href="treningtemak.css?v=20261203">
     <script src="app.js" defer></script>
-    <meta name="theme-color" content="#f7f5ef">
+    <link rel="stylesheet" href="jegtores.css?v=1">
+  <meta name="theme-color" content="#f5f2e9">
   </head>
-  <body class="topics-site">
+  <body class="topics-site deck-topics">
     <a class="skip" href="#main">A tartalomhoz</a>
     <header>
       <a class="brand" href="index.html">jégtörő<span>BUDAI MÁTÉ</span>
@@ -18,37 +19,58 @@
       <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
       <nav id="nav" aria-label="Fő navigáció"><a href="index.html#munka">Mivel kereshetsz?</a><a href="ismerj-meg.html">Ismerj meg</a><a href="rolam.html#referenciak">Referenciák</a><a href="kapcsolat.html" class="contact">Beszéljünk</a></nav></header>
     <main id="main" class="topics topics-index">
-  <section class="topic-intro">
-    <p class="topic-label">Saját programok</p>
-    <h1>Tréningtémák</h1>
-    <p class="topic-lead">Döntötök egy közös tó sorsáról. Újra nekifuttok egy elakadt beszélgetésnek. Vagy kitaláljátok, miért nyúltok mindig a telefonért.</p>
-    <p>Ezekből a helyzetekből dolgozunk. A gyakorlat után megnézzük, hol történik ugyanez nálatok.</p>
+  <section class="topic-intro deck-topic-intro">
+    <h1>Tréning<span>témák<span class="name-dot" aria-hidden="true">.</span></span></h1>
+    <p class="topic-lead">Van olyan gyakorlatom, amihez egy tó kell. Aztán van, amihez elég egy rosszul sikerült mondat.</p>
+    <a class="topic-jump" href="#topics-bevalt">Ugrás a programokhoz <span aria-hidden="true">↓</span></a>
   </section>
-  <section class="topic-section" aria-labelledby="topics-bevalt">
-    <div class="topic-heading"><h2 id="topics-bevalt">Kipróbált tréningek</h2></div>
-    <div class="topic-feature">
-      <a class="topic-lake" href="egyuttmukodes.html">
-        <img src="buszkeseg-halasto.webp" alt="" width="1200" height="675" fetchpriority="high">
-        <div><p class="topic-label">Együttműködés · saját gyakorlatok</p><h3>Együttműködés, amikor tétje van</h3><p>Egy tóból éltek. Amit ma kifogsz, holnap már másnak is hiányozhat. A Halastó, a Kreditjáték és a Padlógáz döntéseiből dolgozunk.</p><span class="topic-card-go">A program <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></div>
-      </a>
-      <div class="topic-feature-side">
-        <a class="topic-case" href="targyalastechnika.html"><p class="topic-label">Tárgyalás</p><h3>Tárgyalástechnika a hétköznapokban</h3><p>„Csütörtökre kell.” „Pénteknél előbb nem megy.” Vajon tényleg az egész anyag kell csütörtökre?</p><span class="topic-card-go">A program <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></a>
-        <a class="topic-case" href="szokasok.html"><p class="topic-label">Szokások</p><h3>Atomi szokások a munkában</h3><p>Öt perce döntöttél úgy, hogy nekiülsz. Már megint a telefonod van a kezedben. Mit állítanál át a környezeteden?</p><span class="topic-card-go">A program <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></a>
+  <section class="lake-board" id="proba" aria-labelledby="lake-title">
+    <div class="lake-print" aria-hidden="true">
+      <svg viewBox="0 0 560 480" preserveAspectRatio="xMidYMid slice" fill="none">
+        <defs>
+          <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#9cdad3" stroke-opacity=".22"/></pattern>
+          <pattern id="water" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)"><path d="M0 0v8" stroke="#62f8d7" stroke-opacity=".43"/></pattern>
+        </defs>
+        <rect width="560" height="480" fill="url(#grid)"/>
+        <g stroke="#70f2da" stroke-width="1.3">
+          <path opacity=".6" d="M-25 164C27 96 87 70 157 76C217 82 224 7 280 9C328 10 321 91 376 94C427 95 477 26 541 56C600 83 568 155 533 183C479 226 512 272 464 301C404 337 405 394 363 445C326 491 252 474 218 436C186 401 161 415 118 393C61 363 65 298 34 289C-1 277-51 289-50 248C-48 218-36 192-25 164Z"/>
+          <path opacity=".7" d="M14 180C49 126 109 96 169 105C221 113 246 40 270 42C301 46 304 118 363 122C430 126 492 59 527 86C563 113 506 155 484 194C459 239 471 263 429 283C378 310 376 391 341 421C309 450 266 438 239 410C209 379 167 389 132 366C95 342 99 288 55 266C21 249-14 267-9 236C-6 216 6 194 14 180Z"/>
+          <path fill="url(#water)" stroke-width="2.8" d="M47 196C80 156 131 120 179 133C228 146 253 78 269 79C288 80 294 146 351 151C407 156 473 105 498 107C516 112 462 164 438 215C422 248 437 255 399 268C352 282 352 373 326 397C297 425 275 403 251 379C215 344 168 366 143 337C118 310 132 272 77 248C54 237 29 239 27 227C26 216 40 203 47 196Z"/>
+          <path stroke-dasharray="3 7" d="M100 212Q203 169 248 234T370 245Q421 224 460 141M235 224Q285 246 298 371" stroke-width="2"/>
+          <circle cx="100" cy="212" r="11" fill="#9affdf"/><circle cx="298" cy="371" r="7" fill="#102b55"/><circle cx="460" cy="141" r="7" fill="#102b55"/>
+          <path d="M100 192v-45H47" /><path d="M407 389h70m-70 5v-10m35 10v-10m35 10v-10"/>
+        </g>
+        <g fill="#c1ffee" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2"><text x="44" y="133">TE ITT</text><text x="400" y="414">KÖZÖS TÓ</text></g>
+        <path class="lake-route" d="M100 212Q203 169 248 234T370 245Q421 224 460 141m-25 16 25-16-3 29" stroke="#fff3ac" stroke-width="4"/>
+        <circle class="lake-dock" cx="100" cy="212" r="20" stroke="#fff3ac" stroke-width="4"/>
+      </svg>
+    </div>
+    <div class="lake-copy">
+      <p class="lake-label">Próbakör / Halastó</p>
+      <h2 id="lake-title">Te most kihajózol?</h2>
+      <p>Abban maradtatok, ma senki nem halászik. Reggel az egyik csapat hajója már kint van. A tieid még a parton állnak, és téged néznek.</p>
+      <div class="lake-choices">
+        <details name="halasto-dontes"><summary>Kimegyünk mi is.</summary><p>Most nem maradtok le a fogásról. De holnap mivel győzöd meg őket, hogy érdemes betartani, amiben megállapodtatok?</p></details>
+        <details name="halasto-dontes"><summary>Mi a parton maradunk.</summary><p>Mire vársz: hogy a többiek is tartsák magukat a megállapodáshoz, vagy hogy valaki visszahívja azt az egy hajót?</p></details>
       </div>
+      <a class="lake-more" href="egyuttmukodes.html">Így dolgozunk ezzel tréningen <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+    </div>
+  </section>
+  <section class="topic-section deck-programs" aria-labelledby="topics-bevalt">
+    <div class="topic-heading"><h2 id="topics-bevalt">Kipróbált tréningek</h2></div>
+    <div class="program-index">
+      <a data-topic href="egyuttmukodes.html"><span class="program-no" aria-hidden="true">01</span><div><h3>Együttműködés, amikor tétje van</h3><p>Halastó, Kreditjáték, Padlógáz. Három saját gyakorlat arról, mi történik a megállapodással, amikor már meg is kéne tartani.</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+      <a data-topic href="targyalastechnika.html"><span class="program-no" aria-hidden="true">02</span><div><h3>Tárgyalástechnika a hétköznapokban</h3><p>„Csütörtökre kell.” „Pénteknél előbb nem megy.” Vajon tényleg az egész anyag kell csütörtökre?</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+      <a data-topic href="szokasok.html"><span class="program-no" aria-hidden="true">03</span><div><h3>Atomi szokások a munkában</h3><p>Öt perce döntöttél úgy, hogy nekiülsz. Már megint a telefonod van a kezedben.</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+      <a data-topic href="vezetes.html"><span class="program-no" aria-hidden="true">04</span><div><h3>Vezetőként szűk mozgástérben</h3><p>Hogyan adj ki munkát és tartsd egyben a csapatot, amikor kevés a mozgástered?</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+      <a data-topic href="kaizen.html"><span class="program-no" aria-hidden="true">05</span><div><h3>Kaizen az irodában</h3><p>Ezt a kört tényleg muszáj még egyszer lefutni?</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
     </div>
   </section>
   <section class="topic-section topic-in-development" aria-labelledby="topics-muhely">
-    <div class="topic-heading"><h2 id="topics-muhely">Amin most dolgozom</h2><p>Két készülő program, két nagyon különböző világ.</p></div>
+    <div class="topic-heading"><h2 id="topics-muhely">Amin most dolgozom</h2></div>
     <div class="topic-pair">
-      <a class="topic-idea" href="kreon-csapda.html"><p class="topic-label">Fejlesztés alatt · döntési szimuláció</p><h3>A Kreón-csapda</h3><p>Van törvény, van kegyelet, és van egy város, aminek holnap is működnie kell. Az Antigoné történetéből indulunk, de hogy melyik jelenet következik, azt már a csoport döntése alakítja.</p><span class="topic-card-go">Az ötlet <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></a>
-      <a class="topic-idea" href="dune-kurzus.html"><p class="topic-label">Fejlesztés alatt · kurzusötlet</p><h3>Dűne-kurzus</h3><p>Miért követik az emberek Paul Atreidest? Egy-egy döntésnél megállunk: mit tudtak a szereplők akkor, és mit tettél volna a helyükben?</p><span class="topic-card-go">Az ötlet <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></a>
-    </div>
-  </section>
-  <section class="topic-section" aria-labelledby="topics-tovabbi">
-    <div class="topic-heading"><h2 id="topics-tovabbi">További tréningtémák</h2></div>
-    <div class="topic-list">
-      <a href="vezetes.html"><div><h3>Vezetőként szűk mozgástérben</h3><p>Hogyan adj ki munkát és tartsd egyben a csapatot, amikor kevés a mozgástered?</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
-      <a href="kaizen.html"><div><h3>Kaizen az irodában</h3><p>Ezt a kört tényleg muszáj még egyszer lefutni?</p></div><svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+      <a data-topic class="topic-idea" href="kreon-csapda.html"><p class="topic-label">Fejlesztés alatt · döntési szimuláció</p><span class="idea-glyph fork" aria-hidden="true"><svg viewBox="0 0 240 65" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 32H72L124 12H235M72 32l52 20h111M226 4l9 8-9 8m0 24 9 8-9 8"/><circle cx="72" cy="32" r="5" fill="currentColor"/></svg></span><h3>A Kreón-csapda</h3><p>Van törvény, van kegyelet, és van egy város, aminek holnap is működnie kell. Az Antigoné történetéből indulunk, de hogy melyik jelenet következik, azt már a csoport döntése alakítja.</p><span class="topic-card-go">Az ötlet <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></a>
+      <a data-topic class="topic-idea" href="dune-kurzus.html"><p class="topic-label">Fejlesztés alatt · kurzusötlet</p><span class="idea-glyph dune" aria-hidden="true"><svg viewBox="0 0 240 65" fill="none" stroke="currentColor" stroke-width="2"><circle cx="175" cy="30" r="23"/><path d="M2 62c60-39 97-47 145-27 38 16 65 23 91 12M2 62c76-23 125-24 174-7 24 8 44 8 62 6"/></svg></span><h3>Dűne-kurzus</h3><p>Miért követik az emberek Paul Atreidest? Egy-egy döntésnél megállunk: mit tudtak a szereplők akkor, és mit tettél volna a helyükben?</p><span class="topic-card-go">Az ötlet <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span></a>
     </div>
   </section>
   <div class="topic-detail-end"><p>A gyakorlatokat és az időtartamot a csoporthoz igazítom.</p><a class="topic-link" href="kapcsolat.html">Beszéljünk a csapatodról <svg class="link-arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></a></div>
