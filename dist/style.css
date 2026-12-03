@@ -672,3 +672,16 @@ main.jt {padding-inline:var(--gutter);}
  .jt-section-head {gap:7px 15px;}
 }
 .jt-partners {margin:0;padding:16px 0;list-style:none;border-block:1px solid var(--jt-line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;color:var(--jt-muted);font-weight:770;font-size:clamp(.94rem,2vw,1.35rem);letter-spacing:-.025em;}
+
+/* The home page follows four visitor questions. */
+.jt-home .jt-role {font-weight:760;margin-bottom:8px;}
+.jt-home .jt-hero-copy {padding-block:clamp(28px,4.2vw,60px);}
+.jt-home .jt-actions {margin-top:16px;}
+.jt-home>.jt-section {margin-block:clamp(29px,4.8vw,66px);}
+.jt-home .jt-section-head {border-top:1px solid var(--jt-line);padding-top:15px;}
+@media(max-width:570px) {
+  .jt-home .jt-hero-copy {padding-block:19px;}
+  .jt-home .jt-role {grid-column:1/-1;margin:13px 0 0;}
+  .jt-home .jt-introline {margin-top:4px;}
+  .jt-home .jt-actions {margin-top:9px;}
+}
