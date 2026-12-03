@@ -65,3 +65,12 @@ finder?.addEventListener('submit', event => {
   result.append(note);
 });
 for(const button of document.querySelectorAll('.share'))button.addEventListener('click',async()=>{const status=button.parentElement.querySelector('.share-status');try{await navigator.clipboard.writeText(location.href);status.textContent='A linket kimásoltam. Küldheted tovább.'}catch{status.textContent='Másold ki a címsorból az oldal linkjét.'}});
+const revealJtAnchor=()=>{
+  const id=location.hash.slice(1);
+  if(!id)return;
+  const target=document.getElementById(id);
+  const disclosure=target?.closest('.jt-more');
+  if(disclosure&&!disclosure.open){disclosure.open=true;target.scrollIntoView();}
+};
+revealJtAnchor();
+window.addEventListener('hashchange',revealJtAnchor);
