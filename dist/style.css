@@ -685,3 +685,26 @@ main.jt {padding-inline:var(--gutter);}
   .jt-home .jt-introline {margin-top:4px;}
   .jt-home .jt-actions {margin-top:9px;}
 }
+
+/* Original campaign art, books and award-winning exercises. */
+.jt-pride-grid {grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;}
+.jt-pride-grid .jt-product {grid-column:span 2;}
+.jt-pride-grid .jt-pride-game {grid-column:span 3;}
+.jt-pride-grid .jt-product-art {height:clamp(128px,17vw,224px);background:#fff;}
+.jt-pride-grid .jt-product-art img {object-fit:contain;display:block;}
+.jt-pride-grid .jt-pride-game .jt-product-art {height:clamp(154px,20vw,260px);background:#e8eee8;}
+.jt-pride-grid .jt-pride-game img {object-fit:cover;}
+.jt-pride-grid .jt-pride-explorer .jt-product-art {background:#f3f5f2;}
+.jt-pride-grid .jt-product>div:nth-child(2) {padding:15px 17px 18px;}
+.jt-pride-grid .jt-product h3 {text-wrap:initial;}
+.jt-tetris-feature {margin-top:8px;}
+@media(max-width:570px) {
+  .jt-pride-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .jt-pride-grid .jt-product,.jt-pride-grid .jt-pride-game {display:block;grid-column:auto;}
+  .jt-pride-grid .jt-pride-explorer {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);align-items:center;}
+  .jt-pride-grid .jt-product-art,.jt-pride-grid .jt-pride-game .jt-product-art {height:clamp(86px,26vw,148px);min-height:0;}
+  .jt-pride-grid .jt-product>div:nth-child(2) {padding:10px 11px 12px;}
+  .jt-pride-grid .jt-product .jt-label {font-size:.64rem;letter-spacing:.075em;}
+}
+.jt-pride-grid .jt-product-art {position:relative;}
+.jt-pride-grid .jt-product-art img {position:absolute;inset:0;object-fit:contain;}
